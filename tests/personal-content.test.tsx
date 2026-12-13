@@ -16,7 +16,7 @@ afterEach(() => {
 });
 
 describe('personal site content', () => {
-  it('shows the About story and further perspectives', async () => {
+  it('shows the About stories and links to the values exercise', async () => {
     render(
       <MemoryRouter>
         <AboutPage />
@@ -26,20 +26,12 @@ describe('personal site content', () => {
     expect(screen.getByRole('heading', { name: 'It started with a borrowed deck of cards.' })).toBeInTheDocument();
     expect(screen.getByText(/the cards belonged to her, so I had to return them/)).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Sort and reflect on your values' })).toBeInTheDocument();
-    expect(screen.getByText(/agreeing on your team’s core values together/)).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: 'Further perspectives' })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'James Clear: Let Your Values Drive Your Choices' })).toHaveAttribute(
-      'href',
-      'https://jamesclear.com/values-choices'
-    );
+    expect(screen.getByRole('link', { name: 'Try the values exercise' })).toHaveAttribute('href', '/exercise');
+    expect(screen.getByRole('heading', { name: 'Talk through what matters' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'One more story about values' })).toBeInTheDocument();
     expect(
-      screen.getByRole('link', { name: 'Brené Brown and Barrett Guillen: Living Into Our Values' })
-    ).toHaveAttribute('href', 'https://brenebrown.com/podcast/living-into-our-values/');
-    expect(screen.getByRole('link', { name: 'Larisa Halilović: Core Values - Your Inner Compass' })).toHaveAttribute(
-      'href',
-      'https://www.youtube.com/watch?v=mL4l75rMIiQ'
-    );
-    expect(screen.getByText(/don’t imply an endorsement of Core Values/)).toBeInTheDocument();
+      screen.getByRole('link', { name: 'put together a reading list on Practically Existential' })
+    ).toHaveAttribute('href', 'https://practicallyexistential.substack.com/p/recent-reader-request');
     await waitFor(() => expect(document.title).toBe('About Core Values · A borrowed deck of cards'));
     expect(document.querySelector('meta[name="description"]')).toHaveAttribute(
       'content',

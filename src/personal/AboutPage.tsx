@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import PageMetadata from './PageMetadata';
 
 export default function AboutPage() {
@@ -37,12 +38,17 @@ export default function AboutPage() {
           Sort and reflect on your values
         </h2>
         <p className="leading-relaxed">
-          Core Values gives you a set of cards to sort by importance. Over a series of rounds, you choose which values
-          to keep. You can add notes about why they matter and come back to your choices later.
+          Sort the cards by how much each value matters to you. As you narrow down your choices, you can add notes about
+          why you kept certain values and come back to them later.
         </p>
         <p className="leading-relaxed">
-          If you’re weighing a decision or thinking about a change, the exercise gives you a starting point for putting
-          your priorities into words. What you take from it is yours to consider.
+          Say you’re weighing up two jobs. If time with family is one of your core values, you might ask what a normal
+          week would look like in each role.
+        </p>
+        <p className="leading-relaxed">
+          <Link to="/exercise" className="editorial-text-link">
+            Try the values exercise
+          </Link>
         </p>
       </section>
 
@@ -51,14 +57,12 @@ export default function AboutPage() {
         aria-labelledby="conversation-heading"
       >
         <h2 id="conversation-heading" className="text-3xl sm:text-4xl">
-          A starting point for a conversation
+          Talk through what matters
         </h2>
         <p className="leading-relaxed">
-          You can use the exercise on your own or bring your chosen values to a conversation with a coach.
-        </p>
-        <p className="leading-relaxed">
-          There’s also a team-focused set for discussing what matters to your team at work and agreeing on your team’s
-          core values together.
+          If you’re working with a coach, bring the values you picked and talk through why they matter to you. If you’re
+          doing the exercise with your team, there’s a separate set of cards to help you discuss what matters at work
+          and agree on the values you want to guide how you work together.
         </p>
       </section>
 
