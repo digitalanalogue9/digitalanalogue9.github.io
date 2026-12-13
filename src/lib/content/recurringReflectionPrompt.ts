@@ -54,7 +54,7 @@ export function composeRecurringReflectionPrompt({
       : 'Address me directly. Treat any notes as my own account, not as independently verified behaviour.'
   }
 
-Keep the complete response between 60 and 100 words. Give me a short, value-focused reflection and end with exactly one focused question. Awareness is enough: do not require an action, plan or change. Any action included in the saved context is something ${isTeam ? 'recorded during the exercise' : 'I chose to record'}, not a task for this reminder.
+Keep the complete response to no more than 175 words. Give me a focused, value-based reflection built around one fresh hypothetical situation. Explore one value, or two only when considering a relevant tension, and end with exactly one focused question. Awareness is enough: do not require an action, plan or change. Any action included in the saved context is something ${isTeam ? 'recorded during the exercise' : 'I chose to record'}, not a task for this reminder.
 
 ${
   isTeam
