@@ -64,48 +64,39 @@ export default function AboutPage() {
 
       <section
         className="max-w-[70ch] space-y-4 border-t border-[var(--editorial-line)] pt-8"
-        aria-labelledby="further-reading"
+        aria-labelledby="values-story"
       >
-        <h2 id="further-reading" className="text-3xl sm:text-4xl">
-          Further perspectives
+        <h2 id="values-story" className="text-3xl sm:text-4xl">
+          One more story about values
         </h2>
         <p className="leading-relaxed">
-          These articles, conversations and talks offer other ways to think about values and the choices we make.
+          When I started my{' '}
+          <a
+            href="https://www.linkedin.com/in/dan-hibbert-8516492/"
+            target="_blank"
+            rel="noreferrer"
+            className="editorial-text-link"
+          >
+            new job in 2025
+          </a>
+          , I met a chap I now really enjoy hanging out with. He helps me fix stuff and we chat about all sorts whilst
+          we’re doing that.
         </p>
-        <ul className="list-inside list-disc space-y-3 leading-relaxed">
-          <li>
-            <a
-              href="https://jamesclear.com/values-choices"
-              target="_blank"
-              rel="noreferrer"
-              className="editorial-text-link"
-            >
-              James Clear: Let Your Values Drive Your Choices
-            </a>
-          </li>
-          <li>
-            <a
-              href="https://brenebrown.com/podcast/living-into-our-values/"
-              target="_blank"
-              rel="noreferrer"
-              className="editorial-text-link"
-            >
-              Brené Brown and Barrett Guillen: Living Into Our Values
-            </a>
-          </li>
-          <li>
-            <a
-              href="https://www.youtube.com/watch?v=mL4l75rMIiQ"
-              target="_blank"
-              rel="noreferrer"
-              className="editorial-text-link"
-            >
-              Larisa Halilović: Core Values - Your Inner Compass
-            </a>
-          </li>
-        </ul>
-        <p className="text-sm leading-relaxed text-[#584451]">
-          These links are provided for further reading and listening. They don’t imply an endorsement of Core Values.
+        <p className="leading-relaxed">
+          When I met his wife, we got talking about core values. I asked if she had a couple of examples I could share
+          here. She went through two years of her writing and{' '}
+          <a
+            href="https://practicallyexistential.substack.com/p/recent-reader-request"
+            target="_blank"
+            rel="noreferrer"
+            className="editorial-text-link"
+          >
+            put together a reading list on Practically Existential
+          </a>
+          .
+        </p>
+        <p className="leading-relaxed">
+          I recommend you get a cup of tea, sit down in a comfy chair and lock in. You will think!
         </p>
       </section>
     </article>

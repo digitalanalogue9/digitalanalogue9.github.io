@@ -58,15 +58,13 @@ test('About and Contact load directly, refresh, and remain usable at 320px', asy
   await expect(page.getByText('No sessions saved in this browser yet.')).toBeVisible();
 
   await page.goto('/about');
-  await expect(page.getByRole('link', { name: 'James Clear: Let Your Values Drive Your Choices' })).toHaveAttribute(
+  const valuesStory = page.getByRole('region', { name: 'One more story about values' });
+  await expect(valuesStory).toBeVisible();
+  await expect(valuesStory.getByRole('link', { name: 'new job in 2025' })).toHaveAttribute(
     'href',
-    'https://jamesclear.com/values-choices'
+    'https://www.linkedin.com/in/dan-hibbert-8516492/'
   );
   await expect(
-    page.getByRole('link', { name: 'Brené Brown and Barrett Guillen: Living Into Our Values' })
-  ).toHaveAttribute('href', 'https://brenebrown.com/podcast/living-into-our-values/');
-  await expect(page.getByRole('link', { name: 'Larisa Halilović: Core Values - Your Inner Compass' })).toHaveAttribute(
-    'href',
-    'https://www.youtube.com/watch?v=mL4l75rMIiQ'
-  );
+    valuesStory.getByRole('link', { name: 'put together a reading list on Practically Existential' })
+  ).toHaveAttribute('href', 'https://practicallyexistential.substack.com/p/recent-reader-request');
 });
